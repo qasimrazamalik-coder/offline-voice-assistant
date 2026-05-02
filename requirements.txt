@@ -1,0 +1,7 @@
+vosk
+sounddevice
+pyttsx3
+pyautogui
+numpy
+scikit-learn
+psutil
